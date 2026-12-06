@@ -1,23 +1,25 @@
-Package: swagger
 Type: Package
+Package: swagger
 Title: Dynamically Generates Documentation from a 'Swagger' Compliant API
 Version: 5.36.0
 Authors@R: c(
-    person("Barret", "Schloerke", role = "aut", email = "barret@rstudio.com", comment = c(ORCID = "0000-0001-9986-114X")),
-    person("Javier", "Luraschi", role = "aut", email = "javier@rstudio.com"),
-    person("Bruno", "Tremblay", role = c("cre", "ctb"), email = "cran@neoxone.com"),
-    person(family = "RStudio", role = "cph"),
-    person(family = "SmartBear Software", role = c("aut", "cph"))
-    )
+    person("Barret", "Schloerke", , "barret@rstudio.com", role = "aut",
+           comment = c(ORCID = "0000-0001-9986-114X")),
+    person("Javier", "Luraschi", , "javier@rstudio.com", role = "aut"),
+    person("Bruno", "Tremblay", , "cran@neoxone.com", role = c("cre", "ctb")),
+    person(, "RStudio", role = "cph"),
+    person(, "SmartBear Software", role = c("aut", "cph"))
+  )
+Description: A collection of 'HTML', 'JavaScript', and 'CSS' assets that
+    dynamically generate beautiful documentation from a 'Swagger'
+    compliant API: <https://swagger.io/specification/>.
+License: Apache License 2.0 | file LICENSE
+URL: https://rstudio.github.io/swagger/,
+    https://github.com/rstudio/swagger
+BugReports: https://github.com/rstudio/swagger/issues
 Suggests:
     jsonlite,
     plumber,
     testthat
-Description: A collection of 'HTML', 'JavaScript', and 'CSS' assets that
-  dynamically generate beautiful documentation from a 'Swagger' compliant API:
-  <https://swagger.io/specification/>.
-License: Apache License 2.0 | file LICENSE
 Encoding: UTF-8
-URL: https://rstudio.github.io/swagger/, https://github.com/rstudio/swagger
-BugReports: https://github.com/rstudio/swagger/issues
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.0.0
