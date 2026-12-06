@@ -1,7 +1,7 @@
 library(devtools)
 library(rvest)
 
-for (swagger_ui_version in c("3.52.5", "4.19.1", "5.32.1")) {
+for (swagger_ui_version in c("3.52.5", "4.19.1", "5.36.0")) {
 
   local({
 
